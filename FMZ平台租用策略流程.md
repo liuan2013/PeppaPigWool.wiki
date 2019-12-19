@@ -46,7 +46,7 @@ https://www.fmz.com/m/add-node
 
 补充一下，如果是在Ubuntu等Linux系统下，需要以后台方式运行托管者程序：
 
-nohup ./robot -s rpcs@a.botvs.com:9902/替换为你的 -p 替换为你的 &
+`nohup ./robot -s rpcs@a.botvs.com:9902/替换为你的 -p 替换为你的 &`
 
 即前面有一个nohup，后面有一个&。运行上面命令后，再键入exit退出终端。
 

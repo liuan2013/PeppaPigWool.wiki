@@ -5,4 +5,4 @@
 
 联系微信：PeppaPigWool
 
-![PeppaPigWool](https://upload-images.jianshu.io/upload_images/13933266-5695eed8d97d5a1f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![PeppaPigWool](https://www.fmz.com/upload/asset/2c988a3c2ec79f151fc2924d9c35c92df6748bd2.png)

@@ -15,7 +15,7 @@
 
 https://www.fmz.com/m/add-platform
 
-
+![](https://www.fmz.com/upload/asset/6ad31feb4f53823cf2c8.png)
 
 
 2. 尽量选择大平台，这个不用说了，小平台哪天被盗了、跑路找谁去；

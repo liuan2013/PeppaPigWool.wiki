@@ -54,7 +54,7 @@ https://www.fmz.com/m/add-node
 
 以上都完成后，可以创建交易所的API，并配置到FMZ平台。每个交易所创建API的流程大致都一样，建议打开Google认证，并针对API绑定IP，为你跑策略的服务器IP，这样可以有效避免API被盗用。
 
-
+![](https://www.fmz.com/upload/asset/6b3469cdccace191bddf.png)
 
 
 ## 获得策略使用权
